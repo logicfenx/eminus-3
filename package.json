@@ -1,0 +1,19 @@
+{
+    "name": "@logicfenx/eminus-3",
+    "version": "1.0.0",
+    "description": "Paquete NPM correspondiente a eminus-3",
+    "main": "index.js",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "repository": {
+        "type": "git",
+        "url": "git+https://github.com/logicfenx/eminus-3.git"
+    },
+    "author": "Logicfenx",
+    "license": "MIT",
+    "bugs": {
+        "url": "https://x-port.net/eminus-3/"
+    },
+    "homepage": "https://x-port.net/eminus-3/"
+}
